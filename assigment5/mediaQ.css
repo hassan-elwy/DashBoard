@@ -1,0 +1,89 @@
+@media screen and (max-width:1277px) {
+
+
+    aside {
+        width: min-content;
+        padding: 0;
+        justify-content: flex-start;
+        overflow-x: hidden;
+
+    }
+
+    aside .logo {
+        justify-content: center;
+    }
+
+    aside .wraper {
+        display: none;
+    }
+
+    aside .minilogo {
+        display: none;
+    }
+
+    aside .hidden {
+        display: block;
+        font-size: 2rem;
+        text-align: center;
+        color: grey;
+
+        padding-block: 2rem;
+        padding-left: 4rem;
+        padding-right: 2rem;
+        border-radius: 20px;
+        margin-inline: 10px;
+
+    }
+
+    aside p {
+        display: none;
+    }
+
+
+    aside .hidden {}
+
+    aside .fa-solid {
+        display: block;
+    }
+
+    main {
+        position: relative;
+        width: 100%;
+        grid-template-areas:
+            "c1 c1 c1 c1 c1 c1"
+            "c2 c2 c3 c3 c4 c4"
+            "c5 c5 c5 c7 c7 c7"
+            "c5 c5 c5 c7 c7 c7"
+            "c6 c6 c6 c6 c6 c6"
+            "c8 c8 c9 c9 c10 c10"
+            "c8 c8 c11 c11 c10 c10"
+        ;
+
+        grid-template-columns:auto;
+
+    }
+
+    table {
+        width: 120vw;
+    }
+
+
+
+
+}
+
+@media screen and (max-width:756px) {
+    aside {
+        display: none;
+    }
+
+    main {
+
+        display: flex;
+        flex-direction: column;
+    }
+
+
+
+
+}

@@ -1,0 +1,767 @@
+/*not structural*/
+span.approved {
+    color: green;
+}
+
+.card {
+    background-color: white;
+}
+
+/**/
+
+/*^general rules ^*/
+:root {
+    font-size: 10px;
+    --BGApprove:#F0FDF4;
+    --colorApprove:#008236;
+    
+}
+
+* {
+    direction: rtl;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "IBM Plex Sans Arabic";
+}
+img{
+    width: 100%;
+}
+body {
+    display: flex;
+    flex-direction: row;
+}
+
+main {
+    background-color: whitesmoke;
+    z-index: 0;
+    width: 100%;
+    padding: 20px;
+    display: grid;
+    grid-template-areas:
+        "c1 c1 c1"
+        "c2 c3 c4"
+        "c5 c6 c6"
+        "c5 c6 c6"
+        "c7 c6 c6"
+        "c7 c6 c6"
+        "c8 c9 c10"
+        "c8 c11 c10"
+    ;
+    align-items:stretch;
+    column-gap: 2%;
+     row-gap:50px;
+     grid-template-columns: max-content;
+
+}
+
+.sticker
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    height: fit-content;
+    background-color:var(--BGApprove) ;
+    margin-right: 15px;
+    padding-inline: 10px;
+    padding-block:5px;
+    border-radius: 5px;
+    color:green;
+    font-weight: 600;
+    box-shadow: 0 0 1px 0;
+}   
+.test.c1 {
+    grid-area: c1;
+    display: flex;
+    justify-content: space-between;
+
+    background-image: linear-gradient(to right,whitesmoke ,white ,whitesmoke);
+    width: 100%;
+    height: fit-content;
+    box-shadow: 0px 0px 1px 0px ;
+
+
+}
+.imgwraper
+{
+    width:50px;
+    height: 50px;
+   border: 3px whitesmoke solid;
+   border-radius: 10px;
+    overflow: hidden;
+    
+}
+
+
+.lhs
+{
+    display: flex;
+}
+.rhs
+{
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.rhs .logo
+{
+    display: flex;
+    justify-content:left;
+    align-self: center;
+
+}
+.rhs .wraper
+{
+    margin-left: 10px;
+}
+.rhs .card
+{
+    padding:5px;
+    padding-inline: 15px;
+    box-shadow: 0 0 2px 0px grey;
+    border-radius: 15px;
+}
+
+.rhs .search
+{
+    background-color: transparent;
+    padding: 10px;
+    font-size: large;
+    color: grey;
+    border-radius: 10px;
+}
+
+.rhs .notification
+{
+    position: relative;
+       background-color: transparent;
+    padding: 10px;
+    font-size: large;
+    color: grey;
+    border-radius: 10px;
+
+}
+.rhs .alerting
+{
+    position:absolute;
+    right: 0;
+    top: 0;
+    translate: 5px -5px;
+    z-index: 1;
+    padding-inline:7px;
+    background-color:red;
+    border-radius: 100%;
+    font-size: 15px;
+    color: white;
+}
+
+
+.test.c1 .logo {}
+
+.test.c2
+ {
+     padding: 20px;
+    grid-area: c2;
+    background-color: white;
+    width: 100%;
+    box-shadow: 0px 0px 2px 0px ;
+
+
+}
+
+.test.c3 {
+     padding: 20px;
+    grid-area: c3;
+    background-color: white;
+
+    width: 100%;
+        box-shadow: 0px 0px 2px 0px ;
+
+}
+
+.test.c4 {
+     padding: 20px;
+        grid-area: c4;
+
+    background-color: white;
+
+    width: 100%;
+        box-shadow: 0px 0px 2px 0px ;
+
+}
+
+.test.c5 {
+    grid-area: c5;
+
+}
+
+.test.c6 {
+     padding: 20px;
+    grid-area: c6;
+    background-color: white;
+    overflow-x: scroll;
+}
+
+.test.c7 {
+    grid-area: c7;
+
+}
+
+.test.c8 {
+    grid-area: c8;
+
+}
+
+.test.c9 {
+    grid-area: c9;
+}
+
+.test.c10 {
+    grid-area: c10;
+}
+
+.test.c11 {
+    grid-area: c11;
+}
+
+.test {
+   
+    border-radius: 20px;
+    width: 100%;
+}
+
+
+h1 {
+    font-size: 5rem;
+}
+
+h2 {
+    margin-block: 2%;
+    font-size: 4rem;
+
+}
+h3
+{
+    font-size:3rem;
+    font-weight: 600;
+}
+h4
+{
+    font-size: 2rem;
+    font-weight: 600;
+}
+h5
+{
+    font-size: 1.5rem;
+}
+
+span {
+    font-size: 1.5rem;
+}
+
+p {
+    font-size: 1.5rem;
+}
+
+/*********Aside  *******/
+
+aside 
+{
+    background-color: white;
+    padding-top: 2%;
+    position: sticky; 
+    z-index: 2;   
+    right: 0;
+    top: 0;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+
+    overflow-y: scroll;
+    scrollbar-width: thin;
+}
+.logo {
+    display: flex;
+    align-items: center;
+
+}
+
+.fa-coins {
+    font-size: 2rem;
+    text-align: center;
+    color: white;
+    background-image: linear-gradient(blue);
+
+    padding-block: 2rem;
+    padding-left: 4rem;
+    padding-right: 2rem;
+    border-radius: 20px;
+    margin-inline: 10px;
+    background-color: blue;
+    box-shadow: lightblue 0px 3px 5px 1px
+}
+
+.wraper {
+    display: inline;
+    font-family: sans-serif;
+}
+
+.logo .wraper h1 {
+
+    font-size: 5rem;
+    font-weight: bolder;
+}
+
+.Aside_half{
+    padding: 20px;
+    font-weight: 600;
+    color:slategray;
+}
+
+.optcontainer {
+    padding-block: 5%;
+    padding-right: 5%;
+
+}
+aside .hidden
+{
+    display:none;
+}
+.option {
+    padding-right: 10%;
+    padding-block: 5%;
+    width: 90%;
+    margin-block: 5px;
+    color: dimgray;
+    font-weight: 400;
+}
+.option p
+{
+    font-size: 2rem;
+}
+.main {
+    background-color: #EFF6FF;
+    border-radius: 10px;
+    color: blue;
+}
+
+.myfontAswome {
+
+    font-size: medium;
+    padding-left: 2%;
+}
+
+.option.AlignNewFont {
+    display: flex;
+}
+
+.option.AlignNewFont p {
+    align-self: center;
+}
+
+p span {
+    font-size: 3rem;
+}
+
+.myfontAswome .fa-arrow-right {
+    display: block;
+    translate: 0 -5px;
+}
+.minilogo
+{
+    height: 40px;
+    width:40px;
+    font-size:2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#EAF3FF;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+
+/**/
+/**table**/
+table{
+    padding: 20px;
+    width: 100%;
+    font-size: 1.5rem;
+    color:dimgrey;
+    row-gap: 2px;
+    border-spacing:0;
+}
+tr th 
+{
+    padding-block: 10px;
+    border-bottom:whitesmoke solid 2px;
+
+   
+}
+tr td{
+    padding-block: 10px;
+    border-bottom: whitesmoke solid 2px;
+}
+.profile
+{
+    display: flex;
+    width: max-content;
+
+}
+.profile .wraper
+{
+    align-items: flex-start;
+    color: black;
+    padding-inline:15px;
+}
+.wraper p
+{
+    color: grey;
+}
+.CircleWrap
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius:100%;
+    overflow: hidden;
+}
+
+td .sticker
+{
+margin: auto; 
+   width: fit-content;
+   font-size: 1.2rem;
+   font-weight: 700;
+   border-radius: 50px;
+   box-shadow: none;
+}
+
+.spacer
+{
+    width: 50%;
+}
+td h5
+{
+    width: max-content;
+text-align: center;
+margin: auto;
+}
+
+/**first beside table**/
+.c5 .card
+{
+    border-radius:15px;
+    box-shadow: 0 0 2px 0 grey;
+
+}
+.c5 h4
+{
+    padding: 20px;
+}
+
+.c5 h5 a
+{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    color:royalblue;
+    justify-content: center;
+        border-top: 2px solid whitesmoke;
+        padding-block: 20px;
+        text-decoration: none;
+
+  
+    
+}
+.createAccount
+{
+    padding-inline: 50px;
+    padding-block: 25px;
+    padding-top: 0;
+    
+    
+}
+
+.createAccount .main
+{
+    padding:10px;
+    display: flex;
+    border-left: 6px solid royalblue;
+    color: black;
+    margin-block: 20px;
+    
+    
+}
+.createAccount .main p
+{
+    padding-block: 5px;
+    color:darkslategrey;
+    font-weight: 500;
+}
+.nullProfile
+{
+    padding-inline: 10px;
+}
+
+
+/*note:option.main->main*/
+
+/*second beside table*/
+.c7 .wraper h3
+{
+    display:flex;
+    justify-content: center;
+}
+
+.c7 .wraper p
+{
+    font-weight: 700;
+    display:flex;
+    justify-content: center;
+}
+
+.c7 .centering{
+    display: flex;
+    justify-content: center;
+    
+}
+.c7 .Small_grid
+{
+    display: grid;
+    grid-template: 
+    "smC1 smC2"
+    "smC3 smC4";
+    column-gap: 20px;
+    row-gap: 20px;
+    padding-block: 20px;
+}
+.gsm .card
+{
+overflow: hidden;
+}
+.gsm .card  .main
+{
+    padding-block: 10px;
+    width: 150px;
+    height: 125px;
+    background-color: #F9FAFB;
+    display: flex;
+    flex-direction: column;
+   
+    
+    align-items: center;
+}
+.gsm h4
+{
+    padding:0;
+    color: black;
+}
+.gsm p
+{
+    color: slategray;
+}
+.gsm .sticker
+{
+    font-size: 1.2rem;
+    color:blue;
+    width: 30px;
+    height:30px;
+    margin: 0;
+    border:none;
+    box-shadow: none;
+}
+
+
+.smC1
+{
+grid-area: smC1;
+
+}
+
+.smC2
+{
+    grid-area: smC2;
+
+    
+}
+
+.smC3
+{
+    grid-area: smC3;
+
+}
+
+.smC4
+{
+    grid-area: smC4;
+
+}
+
+
+/****ميزانية******/
+
+.c8 .createAccount
+{
+    padding-inline: 20px;
+    padding-block: 25px;
+    padding-top: 0;
+    
+    
+}
+.c8 .groupWraper
+{
+    display: flex;
+    justify-content: space-between;
+
+}
+.c8 .createAccount h4
+{
+    padding: 0;
+    font-size:2rem;
+    color:slategrey;
+}
+.c8 .main
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 0 1px 0 ;
+    border: none;
+}
+.c8 .bar_void
+{
+    background-color:silver;
+    width:100%;
+    height: 10px;
+    border-radius: 10px;
+
+}
+.bar_void .bar
+{
+    
+    background-color:royalblue;
+    height: 10px;
+    width: 80%;
+    border-radius: 10px;
+}
+.bar_container
+{
+    position: relative;
+}
+.bar_container p
+{
+    position:absolute;
+    left: 0;
+    top:0;
+    translate: 0 -100%;
+
+}
+.wraper .sticker
+{
+    font-size: 1.3rem;
+    border-radius:100px;
+    background-color:#DCFCE7;
+    box-shadow: none;
+}
+
+.adjustWraper
+{
+    display: flex;
+    padding-block: 10px;
+    
+}
+.main .adjustWraper p{
+    padding: 0;
+}
+
+
+.adjustWraper2{
+    padding-inline: 10px;
+}
+
+/**************chart***********/
+
+.keyChart
+{
+    display: flex;
+    justify-content: center;
+
+}
+.c9 p
+{
+    color:slategray;
+    font-weight: 600;
+    padding-inline: 5px;
+}
+.greenDot
+{
+    background-color:mediumseagreen;
+    width: 15px;
+    height:15px;
+    border-radius: 3px;
+}
+
+.redDot
+{
+    background-color:crimson;
+    width: 15px;
+    height:15px;
+    border-radius:3px;
+    margin-right: 15px;
+
+}
+
+.Chart
+{
+    display: flex;
+    align-items: end;
+}
+.GreenColumn
+{
+    background-color: mediumseagreen;
+    height: 100px;
+    width:15px ;
+    margin-inline: 4px;
+    border-top-left-radius: 3px;
+    border-top-right-radius:3px;
+}
+
+.RedColumn
+{
+    background-color:crimson;
+    height: 40px;
+    width:15px ;
+        border-top-left-radius: 3px;
+    border-top-right-radius:3px;
+}
+.chartGroup
+{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px;
+}
+/******7sab****/
+.c11 .card
+{
+    padding-inline: 20px;
+    padding-bottom: 30px;
+}
+.c11 .card .adjustWraper
+{
+    padding: 10px;
+}
+.c11 .card  p
+{
+    font-weight: 500;
+}
+.c11 .main
+{
+    margin-bottom:20px ;
+}
+
